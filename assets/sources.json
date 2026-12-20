@@ -476,18 +476,18 @@
       "city": "Нелидово",
       "status": "svg",
       "path": "assets/nelidovo/index.svg",
-      "referenceMunicipality": "Флаг муниципального образования город Нелидово Нелидовского района",
-      "note": "",
+      "referenceMunicipality": "Флаг Нелидовского городского округа",
+      "note": "Основное изображение относится к муниципальному образованию. В alternative.svg сохранён прежний вариант из статьи о городе.",
       "reference": {
-        "fileTitle": "Flag_of_Nelidovo_(Tver_oblast).png",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nelidovo_(Tver_oblast).png",
+        "fileTitle": "Flag_of_Nelidovsky_rayon_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nelidovsky_rayon_(Tver_oblast).png",
         "mediaType": "image/png"
       },
       "source": {
-        "fileTitle": "Flag_of_Nelidovo_(Tver_oblast).png",
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Flag_of_Nelidovo_(Tver_oblast).png",
-        "originalSha256": "9246253483f1f98e523a79597055ee793f17f3670251c2099d6558e555ae7526",
-        "localSha256": "372957510105f8cd38d685eebd7c363a31832d1f89a979db468fa9e51335687a",
+        "fileTitle": "Flag_of_Nelidovsky_rayon_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Flag_of_Nelidovsky_rayon_(Tver_oblast).png",
+        "originalSha256": "ccb3eceb67109ae04043efe9702465293b0abb054332f30bada1b4460e322418",
+        "localSha256": "79fcc6e6f251e814afd0e4aef69dcd6ae28dae2e5baccd167a0ed19f920ec019",
         "transformations": [
           "ImageGen reference",
           "PNG",
@@ -502,8 +502,31 @@
         "https://www.vexillographia.ru/russia/subjects/towns/nelidov.htm"
       ],
       "files": {
-        "imagegen.png": "f4c0679ffca5f69ea292361a9e47a0b581af74fa3653c5673cda47df6ce1e719",
-        "index.svg": "372957510105f8cd38d685eebd7c363a31832d1f89a979db468fa9e51335687a"
+        "alternative.imagegen.png": "f4c0679ffca5f69ea292361a9e47a0b581af74fa3653c5673cda47df6ce1e719",
+        "alternative.svg": "372957510105f8cd38d685eebd7c363a31832d1f89a979db468fa9e51335687a",
+        "imagegen.png": "c07ee7ddf0fc5fc16207ea191219e8ea5fa0c788060451142d8a514c6e205f75",
+        "index.svg": "79fcc6e6f251e814afd0e4aef69dcd6ae28dae2e5baccd167a0ed19f920ec019"
+      },
+      "alternative": {
+        "reference": {
+          "fileTitle": "Flag_of_Nelidovo_(Tver_oblast).png",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nelidovo_(Tver_oblast).png",
+          "mediaType": "image/png"
+        },
+        "source": {
+          "fileTitle": "Flag_of_Nelidovo_(Tver_oblast).png",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Flag_of_Nelidovo_(Tver_oblast).png",
+          "originalSha256": "9246253483f1f98e523a79597055ee793f17f3670251c2099d6558e555ae7526",
+          "localSha256": "372957510105f8cd38d685eebd7c363a31832d1f89a979db468fa9e51335687a",
+          "transformations": [
+            "ImageGen reference",
+            "PNG",
+            "Potrace Bézier paths",
+            "SVGO multipass"
+          ]
+        },
+        "path": "assets/nelidovo/alternative.svg",
+        "label": "Флаг муниципального образования город Нелидово Нелидовского района"
       }
     },
     "ostashkov": {
