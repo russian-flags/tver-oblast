@@ -1,0 +1,26 @@
+import type { FlagModule, SettlementSlug } from "./types.js";
+
+export const flagLoaders = Object.freeze({
+  "andreapol": () => import("./loaders/andreapol.js") as Promise<FlagModule>,
+  "bezhetsk": () => import("./loaders/bezhetsk.js") as Promise<FlagModule>,
+  "bologoe": () => import("./loaders/bologoe.js") as Promise<FlagModule>,
+  "vesegonsk": () => import("./loaders/vesegonsk.js") as Promise<FlagModule>,
+  "vyshniy-volochyok": () => import("./loaders/vyshniy-volochyok.js") as Promise<FlagModule>,
+  "zapadnaya-dvina": () => import("./loaders/zapadnaya-dvina.js") as Promise<FlagModule>,
+  "zubtsov": () => import("./loaders/zubtsov.js") as Promise<FlagModule>,
+  "kalyazin": () => import("./loaders/kalyazin.js") as Promise<FlagModule>,
+  "kashin": () => import("./loaders/kashin.js") as Promise<FlagModule>,
+  "kimry": () => import("./loaders/kimry.js") as Promise<FlagModule>,
+  "konakovo": () => import("./loaders/konakovo.js") as Promise<FlagModule>,
+  "krasny-kholm": () => import("./loaders/krasny-kholm.js") as Promise<FlagModule>,
+  "kuvshinovo": () => import("./loaders/kuvshinovo.js") as Promise<FlagModule>,
+  "likhoslavl": () => import("./loaders/likhoslavl.js") as Promise<FlagModule>,
+  "nelidovo": () => import("./loaders/nelidovo.js") as Promise<FlagModule>,
+  "ostashkov": () => import("./loaders/ostashkov.js") as Promise<FlagModule>,
+  "rzhev": () => import("./loaders/rzhev.js") as Promise<FlagModule>,
+  "staritsa": () => import("./loaders/staritsa.js") as Promise<FlagModule>,
+  "tver": () => import("./loaders/tver.js") as Promise<FlagModule>,
+  "torzhok": () => import("./loaders/torzhok.js") as Promise<FlagModule>,
+  "toropets": () => import("./loaders/toropets.js") as Promise<FlagModule>,
+  "udomlya": () => import("./loaders/udomlya.js") as Promise<FlagModule>,
+}) as Readonly<Record<SettlementSlug, () => Promise<FlagModule>>>;

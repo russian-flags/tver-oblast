@@ -1,0 +1,757 @@
+{
+  "checkedOn": "2026-12-20",
+  "referenceIndex": {
+    "url": "https://ru.wikipedia.org/wiki/Города_Тверской_области",
+    "revisionId": null
+  },
+  "flags": {
+    "andreapol": {
+      "city": "Андреаполь",
+      "status": "svg",
+      "path": "assets/andreapol/index.svg",
+      "referenceMunicipality": "Флаг Андреапольского муниципального округа",
+      "note": "По региональному перечню флагов городов и муниципальных образований.",
+      "reference": {
+        "fileTitle": "Flag_of_Andreapolsky_rayon_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Andreapolsky_rayon_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Andreapolsky_rayon_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Flag_of_Andreapolsky_rayon_(Tver_oblast).png",
+        "originalSha256": "12ad7557b075a5c405bb09ba2e20168d90cf648e3c69ae6f565543020fcb4fcc",
+        "localSha256": "1ed87edcd9b2037b79223e350dbe1da52a80bca6218f5293c732a57f00074e58",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Андреаполь",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/andreapl.htm"
+      ],
+      "files": {
+        "imagegen.png": "b291cfe6a160cab4145e167532b1544c475c27541fff6e7d868586519795db56",
+        "index.svg": "1ed87edcd9b2037b79223e350dbe1da52a80bca6218f5293c732a57f00074e58"
+      }
+    },
+    "bezhetsk": {
+      "city": "Бежецк",
+      "status": "svg",
+      "path": "assets/bezhetsk/index.svg",
+      "referenceMunicipality": "Флаг городского поселения — город Бежецк Бежецкого района",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Bezhetsk_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bezhetsk_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Bezhetsk_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Flag_of_Bezhetsk_(Tver_oblast).png",
+        "originalSha256": "6497ab896ed20df6da80ae4ddf68918a5f1256c626185ea1f85d0b099c8362b2",
+        "localSha256": "72bff81ea115492768f0a1ddcc6eef17c7ae5ee735fd3a80cca60514e359eb1f",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Бежецк",
+        "https://ru.wikipedia.org/wiki/Флаг_Бежецка?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/bezheck1.htm"
+      ],
+      "files": {
+        "imagegen.png": "ce2af5bbc7e5fecbede7ef3d7f477098d74c1d88185525825ee278cbd8466e7a",
+        "index.svg": "72bff81ea115492768f0a1ddcc6eef17c7ae5ee735fd3a80cca60514e359eb1f"
+      }
+    },
+    "bologoe": {
+      "city": "Бологое",
+      "status": "svg",
+      "path": "assets/bologoe/index.svg",
+      "referenceMunicipality": "Флаг городского поселения город Бологое Бологовского района",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Bologoe_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bologoe_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Bologoe_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Flag_of_Bologoe_(Tver_oblast).png",
+        "originalSha256": "aa7067d818c585d13fe643a60b1a232ecb31c632e76bb503f8199f8c99516787",
+        "localSha256": "b2281bf70a0745dbe4737506ff6df28149382e89e4d391a018fe5005e6c10dc7",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Бологое",
+        "https://ru.wikipedia.org/wiki/Флаг_Бологого?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/bologoe.htm"
+      ],
+      "files": {
+        "imagegen.png": "3c94179c52da0a0fe7e101768bee5d85b521c8571bca6f765cd880bfe49fe525",
+        "index.svg": "b2281bf70a0745dbe4737506ff6df28149382e89e4d391a018fe5005e6c10dc7"
+      }
+    },
+    "vesegonsk": {
+      "city": "Весьегонск",
+      "status": "svg",
+      "path": "assets/vesegonsk/index.svg",
+      "referenceMunicipality": "Флаг Весьегонского муниципального округа",
+      "note": "По региональному перечню флагов городов и муниципальных образований.",
+      "reference": {
+        "fileTitle": "Flag_of_Vesegonsky_rayon_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Vesegonsky_rayon_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Vesegonsky_rayon_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Flag_of_Vesegonsky_rayon_(Tver_oblast).png",
+        "originalSha256": "a729d5efb92b129991db71c44ffd688d981983a381f6faf7c0405f2be6abb5a8",
+        "localSha256": "e03fbb7061ed3b01a71d41ef2e99c33e8e65a7a19978eefd674772f90602e08a",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Весьегонск",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/vesegon.htm",
+        "https://xn----ctbdbhawihd2alf3aee5b3k.xn--p1ai/municzipalnyj-okrug/simvolika/",
+        "http://www.heraldicum.ru/russia/texts/2001_vesegon.doc"
+      ],
+      "files": {
+        "imagegen.png": "c9ee6fe597e7b78b3bb403816b0f1387e98abe139c20fafb9719589259e99f19",
+        "index.svg": "e03fbb7061ed3b01a71d41ef2e99c33e8e65a7a19978eefd674772f90602e08a"
+      }
+    },
+    "vyshniy-volochyok": {
+      "city": "Вышний Волочёк",
+      "status": "svg",
+      "path": "assets/vyshniy-volochyok/index.svg",
+      "referenceMunicipality": "Флаг Вышневолоцкого городского округа",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Vyshny_Volochyok_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Vyshny_Volochyok_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Vyshny_Volochyok_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Flag_of_Vyshny_Volochyok_(Tver_oblast).png",
+        "originalSha256": "5a101bee76bb1cffa4a0b0ed7fce56f7be2a516b649b191bb6e0a2290bc06160",
+        "localSha256": "c96da4a68e5a1d383a0586a92a0b5f3718f276513ef6e341028f8163a9270cd0",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Вышний_Волочёк",
+        "https://ru.wikipedia.org/wiki/Флаг_Вышнего_Волочка?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/tver.htm",
+        "http://www.v-volok.ru/raion/mun_simv.php"
+      ],
+      "files": {
+        "imagegen.png": "7a9b91d13fffbc7626264d8b2f4b45f5975ab93faee3b1de6b24bb84304f8a73",
+        "index.svg": "c96da4a68e5a1d383a0586a92a0b5f3718f276513ef6e341028f8163a9270cd0"
+      }
+    },
+    "zapadnaya-dvina": {
+      "city": "Западная Двина",
+      "status": "svg",
+      "path": "assets/zapadnaya-dvina/index.svg",
+      "referenceMunicipality": "Флаг Западнодвинского муниципального округа",
+      "note": "По региональному перечню флагов городов и муниципальных образований.",
+      "reference": {
+        "fileTitle": "Flag_of_Zapadnodvinsky_rayon_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Zapadnodvinsky_rayon_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Zapadnodvinsky_rayon_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Flag_of_Zapadnodvinsky_rayon_(Tver_oblast).png",
+        "originalSha256": "72641261474fd273bbc8c2703b295ed698120c3f4d286d108f2285ac27f0b9c8",
+        "localSha256": "e4f8f534aa0f426bc99b3bf7047521ef9f6e78955fa506c234835f390404e8e1",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Западная_Двина_(город)",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/tver.htm"
+      ],
+      "files": {
+        "imagegen.png": "dd1d6f6fd414f7545aa7e2e2a9b0a4fa816d21c0607b1c9e791ada287b91ad0b",
+        "index.svg": "e4f8f534aa0f426bc99b3bf7047521ef9f6e78955fa506c234835f390404e8e1"
+      }
+    },
+    "zubtsov": {
+      "city": "Зубцов",
+      "status": "svg",
+      "path": "assets/zubtsov/index.svg",
+      "referenceMunicipality": "Флаг городского поселения город Зубцов Зубцовского района",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Zubtcov_(Tver_oblast).svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Zubtcov_(Tver_oblast).svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Zubtcov_(Tver_oblast).svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Flag_of_Zubtcov_(Tver_oblast).svg",
+        "originalSha256": "b14d25db7e9b7e9e3255bb4d58967395fad28d1193a90eec5ba5e9a2ff8e4642",
+        "localSha256": "92432231fc29d51b3a4a1a0bb9876b805deb67ccbb4ff3b3750c6ef2ce6c4ea0",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Зубцов",
+        "https://ru.wikipedia.org/wiki/Флаг_Зубцова?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/zubcov.htm"
+      ],
+      "files": {
+        "index.svg": "92432231fc29d51b3a4a1a0bb9876b805deb67ccbb4ff3b3750c6ef2ce6c4ea0"
+      }
+    },
+    "kalyazin": {
+      "city": "Калязин",
+      "status": "svg",
+      "path": "assets/kalyazin/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования «Калязинский район»",
+      "note": "По региональному перечню флагов городов и муниципальных образований.",
+      "reference": {
+        "fileTitle": "Flag_of_Kalyazinsky_rayon_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kalyazinsky_rayon_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Kalyazinsky_rayon_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Flag_of_Kalyazinsky_rayon_(Tver_oblast).png",
+        "originalSha256": "2b10605d838ccfda788de970c11dbda63dda9ddff93e3f0ff99143a630a43d1e",
+        "localSha256": "8d6627b31978f11210720fa3235883652b395d67d7c9be4fa2979f560e537782",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Калязин",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/kalazin.htm"
+      ],
+      "files": {
+        "imagegen.png": "975c6fe496fb12878565e65f70be4e4caf3323ec36df77b34b1a05653d76f1cf",
+        "index.svg": "8d6627b31978f11210720fa3235883652b395d67d7c9be4fa2979f560e537782"
+      }
+    },
+    "kashin": {
+      "city": "Кашин",
+      "status": "svg",
+      "path": "assets/kashin/index.svg",
+      "referenceMunicipality": "Флаг · Кашин",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Kashin_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kashin_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Kashin_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Flag_of_Kashin_(Tver_oblast).png",
+        "originalSha256": "a615c0004565893c262db46788b3771d744734e86e258ccb804b7b83c494d50b",
+        "localSha256": "c638abb814bb4f732269309e36fe50d0fc2501ce1509ac76adc8c4f8fbe71ead",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Кашин",
+        "https://ru.wikipedia.org/wiki/Флаг_Кашина?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/kashin3.htm",
+        "https://www.heraldicum.ru/russia/texts/2023_kashin.pdf",
+        "https://www.heraldicum.ru/russia/texts/texts/2024_kashin.doc"
+      ],
+      "files": {
+        "imagegen.png": "8e73e3a919f0257a22139de8bde7147c454a48c1cbcbf07b38078792083b8121",
+        "index.svg": "c638abb814bb4f732269309e36fe50d0fc2501ce1509ac76adc8c4f8fbe71ead"
+      }
+    },
+    "kimry": {
+      "city": "Кимры",
+      "status": "svg",
+      "path": "assets/kimry/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования «Город Кимры»",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Kimry_(Tver_Oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kimry_(Tver_Oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Kimry_(Tver_Oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Flag_of_Kimry_(Tver_Oblast).png",
+        "originalSha256": "a6534b4518e0c1646675421c78fa54a608e91a92a8d2333a07082c83c444a872",
+        "localSha256": "aafcbfee7e23599d25fdf6dff8501a26d9d135456d65cc0e4b1e3e3b946d037b",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Кимры",
+        "https://ru.wikipedia.org/wiki/Флаг_Кимр?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/kimry.htm"
+      ],
+      "files": {
+        "imagegen.png": "4b9697686e0d0a2fa9eca2c033543f8c855932330198b83d22f776b524dca56c",
+        "index.svg": "aafcbfee7e23599d25fdf6dff8501a26d9d135456d65cc0e4b1e3e3b946d037b"
+      }
+    },
+    "konakovo": {
+      "city": "Конаково",
+      "status": "svg",
+      "path": "assets/konakovo/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования город Конаково Конаковского района",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Konakovo_(Tver_oblast)_(2010).svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Konakovo_(Tver_oblast)_(2010).svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Konakovo_(Tver_oblast)_(2010).svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Flag_of_Konakovo_(Tver_oblast)_(2010).svg",
+        "originalSha256": "9f9dd2ca8e6c0d5369bd88b765ba6d372450f077edf2ca79b9ae685f8c58c3b6",
+        "localSha256": "d0b5434ec81d817a5f681c90896d2e76409549e128ae239cc204be802ac57656",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Конаково",
+        "https://ru.wikipedia.org/wiki/Флаг_Конакова?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/konakovo.htm"
+      ],
+      "files": {
+        "index.svg": "d0b5434ec81d817a5f681c90896d2e76409549e128ae239cc204be802ac57656"
+      }
+    },
+    "krasny-kholm": {
+      "city": "Красный Холм",
+      "status": "svg",
+      "path": "assets/krasny-kholm/index.svg",
+      "referenceMunicipality": "Флаг Краснохолмского муниципального округа",
+      "note": "По региональному перечню флагов городов и муниципальных образований.",
+      "reference": {
+        "fileTitle": "Flag_of_Krasnokholmsky_rayon_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Krasnokholmsky_rayon_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Krasnokholmsky_rayon_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Flag_of_Krasnokholmsky_rayon_(Tver_oblast).png",
+        "originalSha256": "6b627d6a6db6fa6467e5db28e8908c48d1781c1020ed92d66b18862dcd75eab0",
+        "localSha256": "ef209b3cc19043d8dcd5ba09e740555cde815723483775b68fd882a80a23fc4a",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Красный_Холм",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/tver.htm"
+      ],
+      "files": {
+        "imagegen.png": "3336ce678f52eeba8469e034ed15898be4a2534eabf97c1385af9a9f9fdfadfc",
+        "index.svg": "ef209b3cc19043d8dcd5ba09e740555cde815723483775b68fd882a80a23fc4a"
+      }
+    },
+    "kuvshinovo": {
+      "city": "Кувшиново",
+      "status": "svg",
+      "path": "assets/kuvshinovo/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования «Кувшиновский район»",
+      "note": "По региональному перечню флагов городов и муниципальных образований.",
+      "reference": {
+        "fileTitle": "Flag_of_Kuvshinovsky_rayon_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kuvshinovsky_rayon_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Kuvshinovsky_rayon_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Flag_of_Kuvshinovsky_rayon_(Tver_oblast).png",
+        "originalSha256": "1db1b135f8ac51defeec16d6c9b175949fff75eda0073d5ba3072671bdf96308",
+        "localSha256": "a258d94f424791d16bfb79793b065ee36887ec7f829a7dd8a295d8e591548661",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Кувшиново",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/tver.htm"
+      ],
+      "files": {
+        "imagegen.png": "9c113104f8be75259345cd8e0b2ee8d0be7073bac1d6fc576b790b0d07c9bd26",
+        "index.svg": "a258d94f424791d16bfb79793b065ee36887ec7f829a7dd8a295d8e591548661"
+      }
+    },
+    "likhoslavl": {
+      "city": "Лихославль",
+      "status": "svg",
+      "path": "assets/likhoslavl/index.svg",
+      "referenceMunicipality": "Флаг Лихославльского муниципального округа",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Likhoslavlsky_rayon_(Tver_oblast).svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Likhoslavlsky_rayon_(Tver_oblast).svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Likhoslavlsky_rayon_(Tver_oblast).svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Flag_of_Likhoslavlsky_rayon_(Tver_oblast).svg",
+        "originalSha256": "e1c2452734b89895dc61e14886eadd40b915c42ec75e72d799e46b9ed1a012bd",
+        "localSha256": "dbb36231372778d99d68e652d4811ae5ebb604ae5227ab15917c29af2940138e",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Лихославль",
+        "https://ru.wikipedia.org/w/index.php?title=Флаг_Лихославля&action=edit&editintro=T:Нет_статьи/editintro&preload=T:Нет_статьи/preload&preloadparams[]=Q4486825&preloadparams[]=Флаг+Лихославля&preloadparams[]=Универсальная+карточка",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/lihoslav.htm",
+        "http://www.heraldicum.ru/russia/texts/2023_lihoslav.pdf"
+      ],
+      "files": {
+        "index.svg": "dbb36231372778d99d68e652d4811ae5ebb604ae5227ab15917c29af2940138e"
+      }
+    },
+    "nelidovo": {
+      "city": "Нелидово",
+      "status": "svg",
+      "path": "assets/nelidovo/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования город Нелидово Нелидовского района",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Nelidovo_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nelidovo_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Nelidovo_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Flag_of_Nelidovo_(Tver_oblast).png",
+        "originalSha256": "9246253483f1f98e523a79597055ee793f17f3670251c2099d6558e555ae7526",
+        "localSha256": "372957510105f8cd38d685eebd7c363a31832d1f89a979db468fa9e51335687a",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Нелидово",
+        "https://ru.wikipedia.org/w/index.php?title=Флаг_Нелидова&action=edit&editintro=T:Нет_статьи/editintro&preload=T:Нет_статьи/preload&preloadparams[]=Q4487089&preloadparams[]=Флаг+Нелидова&preloadparams[]=Универсальная+карточка",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/nelidov.htm"
+      ],
+      "files": {
+        "imagegen.png": "f4c0679ffca5f69ea292361a9e47a0b581af74fa3653c5673cda47df6ce1e719",
+        "index.svg": "372957510105f8cd38d685eebd7c363a31832d1f89a979db468fa9e51335687a"
+      }
+    },
+    "ostashkov": {
+      "city": "Осташков",
+      "status": "svg",
+      "path": "assets/ostashkov/index.svg",
+      "referenceMunicipality": "Флаг · Осташков",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Ostashkov_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Ostashkov_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Ostashkov_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Flag_of_Ostashkov_(Tver_oblast).png",
+        "originalSha256": "bf9994d8e7def13d5b497da883e42f524424184f521d027f8c4237e14e16528c",
+        "localSha256": "5a12966dde2133979e2ddae07531e4e6a0c07f68186a96ced7a0012fbc3d4588",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Осташков",
+        "https://ru.wikipedia.org/w/index.php?title=Флаг_Осташкова&action=edit&editintro=T:Нет_статьи/editintro&preload=T:Нет_статьи/preload&preloadparams[]=Q4487351&preloadparams[]=Флаг+Осташкова&preloadparams[]=Универсальная+карточка",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/ostashkov.htm",
+        "http://www.heraldicum.ru/russia/texts/2018_ostashk.pdf"
+      ],
+      "files": {
+        "imagegen.png": "41ad043711054e1baad76c30143e5e3bce7cfa45a1a04d523da8f7f1bca10d4e",
+        "index.svg": "5a12966dde2133979e2ddae07531e4e6a0c07f68186a96ced7a0012fbc3d4588"
+      }
+    },
+    "rzhev": {
+      "city": "Ржев",
+      "status": "svg",
+      "path": "assets/rzhev/index.svg",
+      "referenceMunicipality": "Флаг · Ржев",
+      "note": "",
+      "reference": {
+        "fileTitle": "RUS_Ржев_flag.png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:RUS_Ржев_flag.png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "RUS_Ржев_flag.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/RUS_Ржев_flag.png",
+        "originalSha256": "7693eb5c703268c6306eada2bfeb6e335e416914692bb4a345317799a5647cfb",
+        "localSha256": "ab3672a459f39e0b28bcd2c06dfb4bdfe35df89e407d7c5bb320b9e6ee02cb0e",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Ржев",
+        "https://ru.wikipedia.org/wiki/Флаг_Ржева?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/rzhev.htm",
+        "https://www.heraldicum.ru/russia/texts/2022_rzhev.docx"
+      ],
+      "files": {
+        "imagegen.png": "44e5ac916b251fbb9cc2326b7a4151ae3c6d7b713eeb7411d40f6503a6dfafa4",
+        "index.svg": "ab3672a459f39e0b28bcd2c06dfb4bdfe35df89e407d7c5bb320b9e6ee02cb0e"
+      }
+    },
+    "staritsa": {
+      "city": "Старица",
+      "status": "svg",
+      "path": "assets/staritsa/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования «Старицкий район»",
+      "note": "По региональному перечню флагов городов и муниципальных образований.",
+      "reference": {
+        "fileTitle": "Flag_of_Staritcky_rayon_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Staritcky_rayon_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Staritcky_rayon_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Flag_of_Staritcky_rayon_(Tver_oblast).png",
+        "originalSha256": "3e0fc3522eedc2c4dacec0374a5fb7325e92dab9f59a72fa1b059adfb3ea9bcc",
+        "localSha256": "b92b3fdde41201995eb13fa3df458516d6631ff3a714427ca442700e3c9f07c6",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Старица_(город)",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/tver.htm"
+      ],
+      "files": {
+        "imagegen.png": "5b6ce59cfdaa1737c8b91e1e1f016a74383baf5a58376002a0a5f9f7c47b5313",
+        "index.svg": "b92b3fdde41201995eb13fa3df458516d6631ff3a714427ca442700e3c9f07c6"
+      }
+    },
+    "tver": {
+      "city": "Тверь",
+      "status": "svg",
+      "path": "assets/tver/index.svg",
+      "referenceMunicipality": "Флаг · Тверь",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Tver.svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Tver.svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Tver.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Flag_of_Tver.svg",
+        "originalSha256": "9b09667300fa9fc6b89bf43c3119348f63f0e894cc2438f59a5eebaee101a924",
+        "localSha256": "3aaf7ee2558659b9178eebff2ec4da5c905c4f8d8b950188c0555cea180de8ef",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Тверь",
+        "https://ru.wikipedia.org/wiki/Флаг_Твери",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/tvers.htm"
+      ],
+      "files": {
+        "index.svg": "3aaf7ee2558659b9178eebff2ec4da5c905c4f8d8b950188c0555cea180de8ef"
+      }
+    },
+    "torzhok": {
+      "city": "Торжок",
+      "status": "svg",
+      "path": "assets/torzhok/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования город Торжок",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Torzhok_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Torzhok_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Torzhok_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Flag_of_Torzhok_(Tver_oblast).png",
+        "originalSha256": "6f4e8a2ebcad689e8ac0cfd64c6bc2a1e74c0136d8915f28340e33d2c50ba7f6",
+        "localSha256": "059d740bb6c8efc89dcf5d71935b2c5efe01c173f7223c2b31acf038091244c3",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Торжок",
+        "https://ru.wikipedia.org/wiki/Флаг_Торжка",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/torzok.htm",
+        "http://www.torzhok-adm.ru/city/gerb.php",
+        "http://www.heraldicum.ru/russia/texts/2020_torzhok.pdf"
+      ],
+      "files": {
+        "imagegen.png": "06b39ed595c9594977f3d6014d588f75ad00bb467b2ec328ccf64c1cff819a57",
+        "index.svg": "059d740bb6c8efc89dcf5d71935b2c5efe01c173f7223c2b31acf038091244c3"
+      }
+    },
+    "toropets": {
+      "city": "Торопец",
+      "status": "svg",
+      "path": "assets/toropets/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования «Торопецкий район»",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Toropetcky_rayon_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Toropetcky_rayon_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Toropetcky_rayon_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Flag_of_Toropetcky_rayon_(Tver_oblast).png",
+        "originalSha256": "b5ae5b5c83877e6a3d5a471df39883a4f0fa1fe227ba62aef9df1e569aef6726",
+        "localSha256": "102e2a476caa0185630e8c09ecb4e00c7baae26b9d0f31d08b93d14cc8c06377",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Торопец",
+        "https://ru.wikipedia.org/wiki/Флаг_Торопецкого_района?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/toropec.htm"
+      ],
+      "files": {
+        "imagegen.png": "3b113bcafceb4d56c74528004444ea124ff3847a22c04a7ac8242af5375ffe68",
+        "index.svg": "102e2a476caa0185630e8c09ecb4e00c7baae26b9d0f31d08b93d14cc8c06377"
+      }
+    },
+    "udomlya": {
+      "city": "Удомля",
+      "status": "svg",
+      "path": "assets/udomlya/index.svg",
+      "referenceMunicipality": "Флаг Удомельского городского округа",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Udomelsky_rayon_(Tver_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Udomelsky_rayon_(Tver_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Udomelsky_rayon_(Tver_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Flag_of_Udomelsky_rayon_(Tver_oblast).png",
+        "originalSha256": "c421a229334a22ec5dddb44dbf0ca07761a0ff239f8fac1b4d04c5609a206ab6",
+        "localSha256": "21568a51c44ce356fd888e8505ced495aab55b5584d08658ca876abdf8a0634c",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Удомля",
+        "https://ru.wikipedia.org/wiki/Флаги_Тверской_области",
+        "https://www.vexillographia.ru/russia/subjects/tver.htm"
+      ],
+      "files": {
+        "imagegen.png": "688b61ab17b49ae3fbfabaf2815a6211cd851eee7203ccd5710ae8f3c0441134",
+        "index.svg": "21568a51c44ce356fd888e8505ced495aab55b5584d08658ca876abdf8a0634c"
+      }
+    }
+  },
+  "excluded": {
+    "bely": {
+      "city": "Белый",
+      "reason": "Не удалось подтвердить отдельный флаг города по проверенным источникам.",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/Белый_(город)",
+        "https://www.vexillographia.ru/russia/subjects/tver.htm"
+      ]
+    }
+  }
+}
