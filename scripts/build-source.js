@@ -8,6 +8,7 @@ const assetsDir = join(root, "assets");
 const srcDir = join(root, "src");
 const settlementsSource = join(srcDir, "settlements.ts");
 const sourceAssetFileName = "index.svg";
+const settlementStringFields = ["slug", "code", "nameRu", "nameEn", "flagAlt"];
 
 function q(value) {
   return JSON.stringify(value);
@@ -94,8 +95,8 @@ function validateSettlements(settlements) {
   const seen = new Set();
 
   for (const settlement of settlements) {
-    for (const key of ["slug", "code", "nameRu", "nameEn"]) {
-      if (!settlement[key]) {
+    for (const key of settlementStringFields) {
+      if (!settlement[key]?.trim()) {
         throw new Error(`Settlement is missing ${key}: ${JSON.stringify(settlement)}`);
       }
     }
@@ -139,7 +140,7 @@ async function loadSettlements() {
       }
 
       const key = propertyNameText(property.name);
-      if (key === "slug" || key === "code" || key === "nameRu" || key === "nameEn") {
+      if (settlementStringFields.includes(key)) {
         settlement[key] = stringValue(unwrapExpression(property.initializer), sourceFile);
       } else if (key === "aliases") {
         settlement[key] = stringArrayValue(property.initializer, sourceFile);
@@ -216,6 +217,7 @@ async function buildTypes(settlements) {
     "  readonly code: string;",
     "  readonly nameRu: string;",
     "  readonly nameEn: string;",
+    "  readonly flagAlt: string;",
     "  readonly aliases: readonly string[];",
     "}",
     "",
@@ -337,7 +339,7 @@ async function buildLoaderModules(settlements) {
       `export const src = new URL("../flags/${settlement.slug}.svg", import.meta.url).href;`,
       "",
       "export function createImage(options?: FlagImageOptions): HTMLImageElement {",
-      `  return createFlagImage(src, ${q(`Флаг: ${catalog.flags[settlement.slug]?.referenceMunicipality ?? settlement.nameRu}`)}, options);`,
+      `  return createFlagImage(src, ${q(settlement.flagAlt)}, options);`,
       "}",
       "",
       "export default createImage;",
@@ -422,7 +424,6 @@ async function buildIndex() {
 }
 
 const settlements = await loadSettlements();
-const catalog = JSON.parse(await readFile(join(assetsDir, "sources.json"), "utf8"));
 
 await assertFlagAssets(settlements);
 await cleanGeneratedSource();

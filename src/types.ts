@@ -6,6 +6,7 @@ export interface SettlementMeta {
   readonly code: string;
   readonly nameRu: string;
   readonly nameEn: string;
+  readonly flagAlt: string;
   readonly aliases: readonly string[];
 }
 

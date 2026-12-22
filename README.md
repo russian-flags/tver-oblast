@@ -6,15 +6,15 @@ ESM-коллекция SVG-флагов городов Тверской обла
 
 [Список городов Тверской области](https://ru.wikipedia.org/wiki/Города_Тверской_области) содержит 23 записи. В пакет включено флагов — 22. Посёлки и сёла исключены.
 
-Для части городов указан флаг округа или района. Статус и источники приведены в [реестре](assets/sources.json). Реконструкции могут отличаться от оригиналов в деталях.
+Для части городов указан флаг округа или района. Реконструкции могут отличаться от оригиналов в деталях.
 
 Файлы находятся в `assets/<slug>/index.svg`; при сборке их копии попадают в `dist/flags/<slug>.svg`.
 
 ## Состав коллекции
 
-Данные о муниципальном образовании и ссылки на исходные изображения приведены для каждого флага. Не включены города Белый.
+Не включены города Белый.
 
-Итоговые флаги хранятся в `assets/<slug>/index.svg`. Ссылки на источники и этапы обработки указаны в [реестре](assets/sources.json).
+Названия городов в таблице превью ведут к источникам флагов. Подписи для атрибута `alt` хранятся в поле `flagAlt` в [`src/settlements.ts`](./src/settlements.ts).
 
 Для следующих городов показаны флаги муниципальных образований — Нелидово. Прежние варианты доступны в файлах `assets/<slug>/alternative.svg`. Они не входят в API пакета.
 
@@ -22,28 +22,28 @@ ESM-коллекция SVG-флагов городов Тверской обла
 
 | Город | Флаг | slug |
 | --- | --- | --- |
-| Андреаполь | <img src="./assets/andreapol/index.svg" width="120" alt="Андреаполь"> | `andreapol` |
-| Бежецк | <img src="./assets/bezhetsk/index.svg" width="120" alt="Бежецк"> | `bezhetsk` |
-| Бологое | <img src="./assets/bologoe/index.svg" width="120" alt="Бологое"> | `bologoe` |
-| Весьегонск | <img src="./assets/vesegonsk/index.svg" width="120" alt="Весьегонск"> | `vesegonsk` |
-| Вышний Волочёк | <img src="./assets/vyshniy-volochyok/index.svg" width="120" alt="Вышний Волочёк"> | `vyshniy-volochyok` |
-| Западная Двина | <img src="./assets/zapadnaya-dvina/index.svg" width="120" alt="Западная Двина"> | `zapadnaya-dvina` |
-| Зубцов | <img src="./assets/zubtsov/index.svg" width="120" alt="Зубцов"> | `zubtsov` |
-| Калязин | <img src="./assets/kalyazin/index.svg" width="120" alt="Калязин"> | `kalyazin` |
-| Кашин | <img src="./assets/kashin/index.svg" width="120" alt="Кашин"> | `kashin` |
-| Кимры | <img src="./assets/kimry/index.svg" width="120" alt="Кимры"> | `kimry` |
-| Конаково | <img src="./assets/konakovo/index.svg" width="120" alt="Конаково"> | `konakovo` |
-| Красный Холм | <img src="./assets/krasny-kholm/index.svg" width="120" alt="Красный Холм"> | `krasny-kholm` |
-| Кувшиново | <img src="./assets/kuvshinovo/index.svg" width="120" alt="Кувшиново"> | `kuvshinovo` |
-| Лихославль | <img src="./assets/likhoslavl/index.svg" width="120" alt="Лихославль"> | `likhoslavl` |
-| Нелидово | <img src="./assets/nelidovo/index.svg" width="120" alt="Нелидово"> | `nelidovo` |
-| Осташков | <img src="./assets/ostashkov/index.svg" width="120" alt="Осташков"> | `ostashkov` |
-| Ржев | <img src="./assets/rzhev/index.svg" width="120" alt="Ржев"> | `rzhev` |
-| Старица | <img src="./assets/staritsa/index.svg" width="120" alt="Старица"> | `staritsa` |
-| Тверь | <img src="./assets/tver/index.svg" width="120" alt="Тверь"> | `tver` |
-| Торжок | <img src="./assets/torzhok/index.svg" width="120" alt="Торжок"> | `torzhok` |
-| Торопец | <img src="./assets/toropets/index.svg" width="120" alt="Торопец"> | `toropets` |
-| Удомля | <img src="./assets/udomlya/index.svg" width="120" alt="Удомля"> | `udomlya` |
+| [Андреаполь](<https://commons.wikimedia.org/wiki/File:Flag_of_Andreapolsky_rayon_(Tver_oblast).png>) | <img src="./assets/andreapol/index.svg" width="120" alt="Андреаполь"> | `andreapol` |
+| [Бежецк](<https://commons.wikimedia.org/wiki/File:Flag_of_Bezhetsk_(Tver_oblast).png>) | <img src="./assets/bezhetsk/index.svg" width="120" alt="Бежецк"> | `bezhetsk` |
+| [Бологое](<https://commons.wikimedia.org/wiki/File:Flag_of_Bologoe_(Tver_oblast).png>) | <img src="./assets/bologoe/index.svg" width="120" alt="Бологое"> | `bologoe` |
+| [Весьегонск](<https://commons.wikimedia.org/wiki/File:Flag_of_Vesegonsky_rayon_(Tver_oblast).png>) | <img src="./assets/vesegonsk/index.svg" width="120" alt="Весьегонск"> | `vesegonsk` |
+| [Вышний Волочёк](<https://commons.wikimedia.org/wiki/File:Flag_of_Vyshny_Volochyok_(Tver_oblast).png>) | <img src="./assets/vyshniy-volochyok/index.svg" width="120" alt="Вышний Волочёк"> | `vyshniy-volochyok` |
+| [Западная Двина](<https://commons.wikimedia.org/wiki/File:Flag_of_Zapadnodvinsky_rayon_(Tver_oblast).png>) | <img src="./assets/zapadnaya-dvina/index.svg" width="120" alt="Западная Двина"> | `zapadnaya-dvina` |
+| [Зубцов](<https://commons.wikimedia.org/wiki/File:Flag_of_Zubtcov_(Tver_oblast).svg>) | <img src="./assets/zubtsov/index.svg" width="120" alt="Зубцов"> | `zubtsov` |
+| [Калязин](<https://commons.wikimedia.org/wiki/File:Flag_of_Kalyazinsky_rayon_(Tver_oblast).png>) | <img src="./assets/kalyazin/index.svg" width="120" alt="Калязин"> | `kalyazin` |
+| [Кашин](<https://commons.wikimedia.org/wiki/File:Flag_of_Kashin_(Tver_oblast).png>) | <img src="./assets/kashin/index.svg" width="120" alt="Кашин"> | `kashin` |
+| [Кимры](<https://commons.wikimedia.org/wiki/File:Flag_of_Kimry_(Tver_Oblast).png>) | <img src="./assets/kimry/index.svg" width="120" alt="Кимры"> | `kimry` |
+| [Конаково](<https://commons.wikimedia.org/wiki/File:Flag_of_Konakovo_(Tver_oblast)_(2010).svg>) | <img src="./assets/konakovo/index.svg" width="120" alt="Конаково"> | `konakovo` |
+| [Красный Холм](<https://commons.wikimedia.org/wiki/File:Flag_of_Krasnokholmsky_rayon_(Tver_oblast).png>) | <img src="./assets/krasny-kholm/index.svg" width="120" alt="Красный Холм"> | `krasny-kholm` |
+| [Кувшиново](<https://commons.wikimedia.org/wiki/File:Flag_of_Kuvshinovsky_rayon_(Tver_oblast).png>) | <img src="./assets/kuvshinovo/index.svg" width="120" alt="Кувшиново"> | `kuvshinovo` |
+| [Лихославль](<https://commons.wikimedia.org/wiki/File:Flag_of_Likhoslavlsky_rayon_(Tver_oblast).svg>) | <img src="./assets/likhoslavl/index.svg" width="120" alt="Лихославль"> | `likhoslavl` |
+| [Нелидово](<https://commons.wikimedia.org/wiki/File:Flag_of_Nelidovsky_rayon_(Tver_oblast).png>) | <img src="./assets/nelidovo/index.svg" width="120" alt="Нелидово"> | `nelidovo` |
+| [Осташков](<https://commons.wikimedia.org/wiki/File:Flag_of_Ostashkov_(Tver_oblast).png>) | <img src="./assets/ostashkov/index.svg" width="120" alt="Осташков"> | `ostashkov` |
+| [Ржев](<https://commons.wikimedia.org/wiki/File:RUS_Ржев_flag.png>) | <img src="./assets/rzhev/index.svg" width="120" alt="Ржев"> | `rzhev` |
+| [Старица](<https://commons.wikimedia.org/wiki/File:Flag_of_Staritcky_rayon_(Tver_oblast).png>) | <img src="./assets/staritsa/index.svg" width="120" alt="Старица"> | `staritsa` |
+| [Тверь](<https://commons.wikimedia.org/wiki/File:Flag_of_Tver.svg>) | <img src="./assets/tver/index.svg" width="120" alt="Тверь"> | `tver` |
+| [Торжок](<https://commons.wikimedia.org/wiki/File:Flag_of_Torzhok_(Tver_oblast).png>) | <img src="./assets/torzhok/index.svg" width="120" alt="Торжок"> | `torzhok` |
+| [Торопец](<https://commons.wikimedia.org/wiki/File:Flag_of_Toropetcky_rayon_(Tver_oblast).png>) | <img src="./assets/toropets/index.svg" width="120" alt="Торопец"> | `toropets` |
+| [Удомля](<https://commons.wikimedia.org/wiki/File:Flag_of_Udomelsky_rayon_(Tver_oblast).png>) | <img src="./assets/udomlya/index.svg" width="120" alt="Удомля"> | `udomlya` |
 
 ## Возможности
 
@@ -78,6 +78,7 @@ console.log(settlements[0]);
 //   "code": "ANDREAPOL",
 //   "nameRu": "Андреаполь",
 //   "nameEn": "Andreapol",
+//   "flagAlt": "Флаг Андреапольского муниципального округа",
 //   "aliases": []
 // }
 
@@ -171,7 +172,7 @@ button.addEventListener("pointerenter", () => {
 
 | Экспорт | Описание |
 | --- | --- |
-| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Массив всех доступных slug. |
 | `normalizeSettlementInput(input)` | Нормализует пользовательский ввод перед поиском. |
 | `resolveSettlementSlug(input)` | Возвращает slug по slug, коду, названию или alias. |

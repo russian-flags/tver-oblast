@@ -6,6 +6,7 @@ import {
   loadFlagModule,
   preloadFlag,
 } from "../dist/dynamic.js";
+import { settlements } from "../dist/index.js";
 import { installTestImage } from "./helpers/test-image.js";
 
 const ImageCtor = installTestImage();
@@ -57,10 +58,12 @@ await assert.rejects(
   /Unknown Tver Oblast settlement: unknown/
 );
 
-const { settlements } = await import("../dist/index.js");
-for (const {slug, code, nameRu} of settlements) {
+for (const { slug, code, nameRu, flagAlt } of settlements) {
   const mod = await loadFlagModule(code);
   assert.equal(mod, await loadFlagModule(nameRu));
   assert.ok(mod.src.endsWith("/flags/" + slug + ".svg"));
-  assert.equal((await loadFlag(slug)).src, mod.src);
+  const image = await loadFlag(slug);
+  assert.equal(image.src, mod.src);
+  assert.match(flagAlt, /^Флаг(?: |: )\S/);
+  assert.equal(image.alt, flagAlt);
 }

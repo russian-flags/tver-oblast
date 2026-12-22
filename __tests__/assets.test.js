@@ -1,6 +1,5 @@
-import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
-import { readFile, stat } from "node:fs/promises";
+import { readdir, readFile, stat } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { settlementSlugs, settlements } from "../dist/meta.js";
@@ -25,16 +24,6 @@ for (const settlement of settlements) {
 
 assert.equal(settlementSlugs.length, settlements.length);
 
-const catalog = JSON.parse(await readFile(join(root, "assets/sources.json"), "utf8"));
-assert.deepEqual(Object.keys(catalog.flags), settlementSlugs);
-assert.equal(settlements.length + Object.keys(catalog.excluded).length, 23);
-for (const {slug, nameRu} of settlements) {
-  const entry = catalog.flags[slug];
-  assert.equal(entry.city, nameRu);
-  assert.equal(entry.files["index.svg"], entry.source.localSha256);
-  assert.match(entry.source.originalSha256, /^[a-f0-9]{64}$/);
-  for (const [file, hash] of Object.entries(entry.files)) {
-    const bytes = await readFile(join(root, "assets", slug, file));
-    assert.equal(createHash("sha256").update(bytes).digest("hex"), hash, slug + "/" + file);
-  }
-}
+const assets = await readdir(join(root, "assets"), { withFileTypes: true });
+const assetSlugs = assets.filter((entry) => entry.isDirectory()).map((entry) => entry.name);
+assert.deepEqual(assetSlugs.sort(), [...settlementSlugs].sort());
