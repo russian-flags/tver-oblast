@@ -20,11 +20,11 @@
         "fileTitle": "Flag_of_Andreapolsky_rayon_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Flag_of_Andreapolsky_rayon_(Tver_oblast).png",
         "originalSha256": "12ad7557b075a5c405bb09ba2e20168d90cf648e3c69ae6f565543020fcb4fcc",
-        "localSha256": "1ed87edcd9b2037b79223e350dbe1da52a80bca6218f5293c732a57f00074e58",
+        "localSha256": "30befd719d087c9cd055422306dcf32b470e1a236c4227aee782c2a13f71a02d",
         "transformations": [
           "ImageGen reference",
           "PNG",
-          "Potrace Bézier paths",
+          "SVG geometry redrawn from reference",
           "SVGO multipass"
         ]
       },
@@ -34,8 +34,7 @@
         "https://www.vexillographia.ru/russia/subjects/towns/andreapl.htm"
       ],
       "files": {
-        "imagegen.png": "b291cfe6a160cab4145e167532b1544c475c27541fff6e7d868586519795db56",
-        "index.svg": "1ed87edcd9b2037b79223e350dbe1da52a80bca6218f5293c732a57f00074e58"
+        "index.svg": "30befd719d087c9cd055422306dcf32b470e1a236c4227aee782c2a13f71a02d"
       }
     },
     "bezhetsk": {
@@ -53,11 +52,11 @@
         "fileTitle": "Flag_of_Bezhetsk_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Flag_of_Bezhetsk_(Tver_oblast).png",
         "originalSha256": "6497ab896ed20df6da80ae4ddf68918a5f1256c626185ea1f85d0b099c8362b2",
-        "localSha256": "72bff81ea115492768f0a1ddcc6eef17c7ae5ee735fd3a80cca60514e359eb1f",
+        "localSha256": "543f318260a22dc2287237f8087fa676d8ac311939d12775e6c81cb84a67e5ba",
         "transformations": [
           "ImageGen reference",
           "PNG",
-          "Potrace Bézier paths",
+          "SVG geometry redrawn from reference",
           "SVGO multipass"
         ]
       },
@@ -68,8 +67,7 @@
         "https://www.vexillographia.ru/russia/subjects/towns/bezheck1.htm"
       ],
       "files": {
-        "imagegen.png": "ce2af5bbc7e5fecbede7ef3d7f477098d74c1d88185525825ee278cbd8466e7a",
-        "index.svg": "72bff81ea115492768f0a1ddcc6eef17c7ae5ee735fd3a80cca60514e359eb1f"
+        "index.svg": "543f318260a22dc2287237f8087fa676d8ac311939d12775e6c81cb84a67e5ba"
       }
     },
     "bologoe": {
@@ -87,11 +85,11 @@
         "fileTitle": "Flag_of_Bologoe_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Flag_of_Bologoe_(Tver_oblast).png",
         "originalSha256": "aa7067d818c585d13fe643a60b1a232ecb31c632e76bb503f8199f8c99516787",
-        "localSha256": "b2281bf70a0745dbe4737506ff6df28149382e89e4d391a018fe5005e6c10dc7",
+        "localSha256": "70a1e41498210d1eebaf09ade5bcfe72b52ef1c9ca01e78dc6a9d6a0e0e311d5",
         "transformations": [
           "ImageGen reference",
           "PNG",
-          "Potrace Bézier paths",
+          "SVG geometry redrawn from reference",
           "SVGO multipass"
         ]
       },
@@ -102,8 +100,7 @@
         "https://www.vexillographia.ru/russia/subjects/towns/bologoe.htm"
       ],
       "files": {
-        "imagegen.png": "3c94179c52da0a0fe7e101768bee5d85b521c8571bca6f765cd880bfe49fe525",
-        "index.svg": "b2281bf70a0745dbe4737506ff6df28149382e89e4d391a018fe5005e6c10dc7"
+        "index.svg": "70a1e41498210d1eebaf09ade5bcfe72b52ef1c9ca01e78dc6a9d6a0e0e311d5"
       }
     },
     "vesegonsk": {
@@ -121,11 +118,12 @@
         "fileTitle": "Flag_of_Vesegonsky_rayon_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Flag_of_Vesegonsky_rayon_(Tver_oblast).png",
         "originalSha256": "a729d5efb92b129991db71c44ffd688d981983a381f6faf7c0405f2be6abb5a8",
-        "localSha256": "e03fbb7061ed3b01a71d41ef2e99c33e8e65a7a19978eefd674772f90602e08a",
+        "localSha256": "417f3060b4b13c6147db164d9ff5f76322552981d051c69c2a870bc9c5166583",
         "transformations": [
           "ImageGen reference",
           "PNG",
           "Potrace Bézier paths",
+          "SVG contour cleanup",
           "SVGO multipass"
         ]
       },
@@ -137,8 +135,7 @@
         "http://www.heraldicum.ru/russia/texts/2001_vesegon.doc"
       ],
       "files": {
-        "imagegen.png": "c9ee6fe597e7b78b3bb403816b0f1387e98abe139c20fafb9719589259e99f19",
-        "index.svg": "e03fbb7061ed3b01a71d41ef2e99c33e8e65a7a19978eefd674772f90602e08a"
+        "index.svg": "417f3060b4b13c6147db164d9ff5f76322552981d051c69c2a870bc9c5166583"
       }
     },
     "vyshniy-volochyok": {
@@ -156,11 +153,12 @@
         "fileTitle": "Flag_of_Vyshny_Volochyok_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Flag_of_Vyshny_Volochyok_(Tver_oblast).png",
         "originalSha256": "5a101bee76bb1cffa4a0b0ed7fce56f7be2a516b649b191bb6e0a2290bc06160",
-        "localSha256": "c96da4a68e5a1d383a0586a92a0b5f3718f276513ef6e341028f8163a9270cd0",
+        "localSha256": "d1c09bf0bf84faf6837c61fbe3acc45637b4e82a69f8ab29f718266d67697602",
         "transformations": [
           "ImageGen reference",
           "PNG",
           "Potrace Bézier paths",
+          "SVG contour cleanup",
           "SVGO multipass"
         ]
       },
@@ -172,8 +170,7 @@
         "http://www.v-volok.ru/raion/mun_simv.php"
       ],
       "files": {
-        "imagegen.png": "7a9b91d13fffbc7626264d8b2f4b45f5975ab93faee3b1de6b24bb84304f8a73",
-        "index.svg": "c96da4a68e5a1d383a0586a92a0b5f3718f276513ef6e341028f8163a9270cd0"
+        "index.svg": "d1c09bf0bf84faf6837c61fbe3acc45637b4e82a69f8ab29f718266d67697602"
       }
     },
     "zapadnaya-dvina": {
@@ -191,11 +188,11 @@
         "fileTitle": "Flag_of_Zapadnodvinsky_rayon_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Flag_of_Zapadnodvinsky_rayon_(Tver_oblast).png",
         "originalSha256": "72641261474fd273bbc8c2703b295ed698120c3f4d286d108f2285ac27f0b9c8",
-        "localSha256": "e4f8f534aa0f426bc99b3bf7047521ef9f6e78955fa506c234835f390404e8e1",
+        "localSha256": "68402b3af17345333dc4eb6b8128dd8d9c9eb87a61a47b17d2f55c241735804a",
         "transformations": [
           "ImageGen reference",
           "PNG",
-          "Potrace Bézier paths",
+          "SVG geometry redrawn from reference",
           "SVGO multipass"
         ]
       },
@@ -205,8 +202,7 @@
         "https://www.vexillographia.ru/russia/subjects/tver.htm"
       ],
       "files": {
-        "imagegen.png": "dd1d6f6fd414f7545aa7e2e2a9b0a4fa816d21c0607b1c9e791ada287b91ad0b",
-        "index.svg": "e4f8f534aa0f426bc99b3bf7047521ef9f6e78955fa506c234835f390404e8e1"
+        "index.svg": "68402b3af17345333dc4eb6b8128dd8d9c9eb87a61a47b17d2f55c241735804a"
       }
     },
     "zubtsov": {
@@ -224,9 +220,10 @@
         "fileTitle": "Flag_of_Zubtcov_(Tver_oblast).svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Flag_of_Zubtcov_(Tver_oblast).svg",
         "originalSha256": "b14d25db7e9b7e9e3255bb4d58967395fad28d1193a90eec5ba5e9a2ff8e4642",
-        "localSha256": "92432231fc29d51b3a4a1a0bb9876b805deb67ccbb4ff3b3750c6ef2ce6c4ea0",
+        "localSha256": "95e1703cfcd1213ea85bd1e9e6f07173b2ef4f1756aae0f63fe9cceaa0ca96cb",
         "transformations": [
           "Wikimedia SVG",
+          "Aligned repeating shapes",
           "SVGO multipass"
         ]
       },
@@ -237,7 +234,7 @@
         "https://www.vexillographia.ru/russia/subjects/towns/zubcov.htm"
       ],
       "files": {
-        "index.svg": "92432231fc29d51b3a4a1a0bb9876b805deb67ccbb4ff3b3750c6ef2ce6c4ea0"
+        "index.svg": "95e1703cfcd1213ea85bd1e9e6f07173b2ef4f1756aae0f63fe9cceaa0ca96cb"
       }
     },
     "kalyazin": {
@@ -255,11 +252,11 @@
         "fileTitle": "Flag_of_Kalyazinsky_rayon_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Flag_of_Kalyazinsky_rayon_(Tver_oblast).png",
         "originalSha256": "2b10605d838ccfda788de970c11dbda63dda9ddff93e3f0ff99143a630a43d1e",
-        "localSha256": "8d6627b31978f11210720fa3235883652b395d67d7c9be4fa2979f560e537782",
+        "localSha256": "5d6ee50fa5b8df26e365d441f5d7e09482e2bc283c0cc592c8288b428c1bb02e",
         "transformations": [
           "ImageGen reference",
           "PNG",
-          "Potrace Bézier paths",
+          "SVG geometry redrawn from reference",
           "SVGO multipass"
         ]
       },
@@ -269,8 +266,7 @@
         "https://www.vexillographia.ru/russia/subjects/towns/kalazin.htm"
       ],
       "files": {
-        "imagegen.png": "975c6fe496fb12878565e65f70be4e4caf3323ec36df77b34b1a05653d76f1cf",
-        "index.svg": "8d6627b31978f11210720fa3235883652b395d67d7c9be4fa2979f560e537782"
+        "index.svg": "5d6ee50fa5b8df26e365d441f5d7e09482e2bc283c0cc592c8288b428c1bb02e"
       }
     },
     "kashin": {
@@ -288,11 +284,11 @@
         "fileTitle": "Flag_of_Kashin_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Flag_of_Kashin_(Tver_oblast).png",
         "originalSha256": "a615c0004565893c262db46788b3771d744734e86e258ccb804b7b83c494d50b",
-        "localSha256": "c638abb814bb4f732269309e36fe50d0fc2501ce1509ac76adc8c4f8fbe71ead",
+        "localSha256": "a83282ffead1bf933b208441879248353a9848f7df9b696dbf394d14ce024302",
         "transformations": [
           "ImageGen reference",
           "PNG",
-          "Potrace Bézier paths",
+          "SVG geometry redrawn from reference",
           "SVGO multipass"
         ]
       },
@@ -305,8 +301,7 @@
         "https://www.heraldicum.ru/russia/texts/texts/2024_kashin.doc"
       ],
       "files": {
-        "imagegen.png": "8e73e3a919f0257a22139de8bde7147c454a48c1cbcbf07b38078792083b8121",
-        "index.svg": "c638abb814bb4f732269309e36fe50d0fc2501ce1509ac76adc8c4f8fbe71ead"
+        "index.svg": "a83282ffead1bf933b208441879248353a9848f7df9b696dbf394d14ce024302"
       }
     },
     "kimry": {
@@ -324,11 +319,11 @@
         "fileTitle": "Flag_of_Kimry_(Tver_Oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Flag_of_Kimry_(Tver_Oblast).png",
         "originalSha256": "a6534b4518e0c1646675421c78fa54a608e91a92a8d2333a07082c83c444a872",
-        "localSha256": "aafcbfee7e23599d25fdf6dff8501a26d9d135456d65cc0e4b1e3e3b946d037b",
+        "localSha256": "ca4ab4421044bdd8ee0504b3689c1e990518df9cd8a01668f9f427421fbb9875",
         "transformations": [
           "ImageGen reference",
           "PNG",
-          "Potrace Bézier paths",
+          "SVG geometry redrawn from reference",
           "SVGO multipass"
         ]
       },
@@ -339,8 +334,7 @@
         "https://www.vexillographia.ru/russia/subjects/towns/kimry.htm"
       ],
       "files": {
-        "imagegen.png": "4b9697686e0d0a2fa9eca2c033543f8c855932330198b83d22f776b524dca56c",
-        "index.svg": "aafcbfee7e23599d25fdf6dff8501a26d9d135456d65cc0e4b1e3e3b946d037b"
+        "index.svg": "ca4ab4421044bdd8ee0504b3689c1e990518df9cd8a01668f9f427421fbb9875"
       }
     },
     "konakovo": {
@@ -358,7 +352,7 @@
         "fileTitle": "Flag_of_Konakovo_(Tver_oblast)_(2010).svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Flag_of_Konakovo_(Tver_oblast)_(2010).svg",
         "originalSha256": "9f9dd2ca8e6c0d5369bd88b765ba6d372450f077edf2ca79b9ae685f8c58c3b6",
-        "localSha256": "d0b5434ec81d817a5f681c90896d2e76409549e128ae239cc204be802ac57656",
+        "localSha256": "77bfeff4c04ec23e4fdc82055b8a1b7279575e2a41a20bf03ef1e37f4f595df3",
         "transformations": [
           "Wikimedia SVG",
           "SVGO multipass"
@@ -371,7 +365,7 @@
         "https://www.vexillographia.ru/russia/subjects/towns/konakovo.htm"
       ],
       "files": {
-        "index.svg": "d0b5434ec81d817a5f681c90896d2e76409549e128ae239cc204be802ac57656"
+        "index.svg": "77bfeff4c04ec23e4fdc82055b8a1b7279575e2a41a20bf03ef1e37f4f595df3"
       }
     },
     "krasny-kholm": {
@@ -389,11 +383,12 @@
         "fileTitle": "Flag_of_Krasnokholmsky_rayon_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Flag_of_Krasnokholmsky_rayon_(Tver_oblast).png",
         "originalSha256": "6b627d6a6db6fa6467e5db28e8908c48d1781c1020ed92d66b18862dcd75eab0",
-        "localSha256": "ef209b3cc19043d8dcd5ba09e740555cde815723483775b68fd882a80a23fc4a",
+        "localSha256": "5524797fa57287599740d39442cc7fa13422db1b45bbf4078d072705c2ebcfec",
         "transformations": [
           "ImageGen reference",
           "PNG",
           "Potrace Bézier paths",
+          "SVG contour cleanup",
           "SVGO multipass"
         ]
       },
@@ -403,8 +398,7 @@
         "https://www.vexillographia.ru/russia/subjects/tver.htm"
       ],
       "files": {
-        "imagegen.png": "3336ce678f52eeba8469e034ed15898be4a2534eabf97c1385af9a9f9fdfadfc",
-        "index.svg": "ef209b3cc19043d8dcd5ba09e740555cde815723483775b68fd882a80a23fc4a"
+        "index.svg": "5524797fa57287599740d39442cc7fa13422db1b45bbf4078d072705c2ebcfec"
       }
     },
     "kuvshinovo": {
@@ -422,11 +416,12 @@
         "fileTitle": "Flag_of_Kuvshinovsky_rayon_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Flag_of_Kuvshinovsky_rayon_(Tver_oblast).png",
         "originalSha256": "1db1b135f8ac51defeec16d6c9b175949fff75eda0073d5ba3072671bdf96308",
-        "localSha256": "a258d94f424791d16bfb79793b065ee36887ec7f829a7dd8a295d8e591548661",
+        "localSha256": "65ea33e868f6492487b60c2b9e4123dd957f1d3e555947f7ddb46de8b9707b09",
         "transformations": [
           "ImageGen reference",
           "PNG",
           "Potrace Bézier paths",
+          "SVG contour cleanup",
           "SVGO multipass"
         ]
       },
@@ -436,8 +431,7 @@
         "https://www.vexillographia.ru/russia/subjects/tver.htm"
       ],
       "files": {
-        "imagegen.png": "9c113104f8be75259345cd8e0b2ee8d0be7073bac1d6fc576b790b0d07c9bd26",
-        "index.svg": "a258d94f424791d16bfb79793b065ee36887ec7f829a7dd8a295d8e591548661"
+        "index.svg": "65ea33e868f6492487b60c2b9e4123dd957f1d3e555947f7ddb46de8b9707b09"
       }
     },
     "likhoslavl": {
@@ -455,10 +449,11 @@
         "fileTitle": "Flag_of_Likhoslavlsky_rayon_(Tver_oblast).svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Flag_of_Likhoslavlsky_rayon_(Tver_oblast).svg",
         "originalSha256": "e1c2452734b89895dc61e14886eadd40b915c42ec75e72d799e46b9ed1a012bd",
-        "localSha256": "dbb36231372778d99d68e652d4811ae5ebb604ae5227ab15917c29af2940138e",
+        "localSha256": "465ba725a438234ba77b7b3e58703aaa242f592dfcc5f547d3bf2bb279a4fedc",
         "transformations": [
           "Wikimedia SVG",
-          "SVGO multipass"
+          "SVGO multipass",
+          "Merged matching fills"
         ]
       },
       "references": [
@@ -469,7 +464,7 @@
         "http://www.heraldicum.ru/russia/texts/2023_lihoslav.pdf"
       ],
       "files": {
-        "index.svg": "dbb36231372778d99d68e652d4811ae5ebb604ae5227ab15917c29af2940138e"
+        "index.svg": "465ba725a438234ba77b7b3e58703aaa242f592dfcc5f547d3bf2bb279a4fedc"
       }
     },
     "nelidovo": {
@@ -487,11 +482,12 @@
         "fileTitle": "Flag_of_Nelidovsky_rayon_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Flag_of_Nelidovsky_rayon_(Tver_oblast).png",
         "originalSha256": "ccb3eceb67109ae04043efe9702465293b0abb054332f30bada1b4460e322418",
-        "localSha256": "79fcc6e6f251e814afd0e4aef69dcd6ae28dae2e5baccd167a0ed19f920ec019",
+        "localSha256": "f2b2a92f42f7c232bd2554bc616db186af5cd6d71f6a2e2cbe0874bde9b53e49",
         "transformations": [
           "ImageGen reference",
           "PNG",
           "Potrace Bézier paths",
+          "SVG contour cleanup",
           "SVGO multipass"
         ]
       },
@@ -502,10 +498,8 @@
         "https://www.vexillographia.ru/russia/subjects/towns/nelidov.htm"
       ],
       "files": {
-        "alternative.imagegen.png": "f4c0679ffca5f69ea292361a9e47a0b581af74fa3653c5673cda47df6ce1e719",
-        "alternative.svg": "372957510105f8cd38d685eebd7c363a31832d1f89a979db468fa9e51335687a",
-        "imagegen.png": "c07ee7ddf0fc5fc16207ea191219e8ea5fa0c788060451142d8a514c6e205f75",
-        "index.svg": "79fcc6e6f251e814afd0e4aef69dcd6ae28dae2e5baccd167a0ed19f920ec019"
+        "alternative.svg": "15c2b3b9af04a54db5a0bf08ec8fcf7e6f6bf3450044e6fde27e700a93d901cd",
+        "index.svg": "f2b2a92f42f7c232bd2554bc616db186af5cd6d71f6a2e2cbe0874bde9b53e49"
       },
       "alternative": {
         "reference": {
@@ -517,11 +511,12 @@
           "fileTitle": "Flag_of_Nelidovo_(Tver_oblast).png",
           "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Flag_of_Nelidovo_(Tver_oblast).png",
           "originalSha256": "9246253483f1f98e523a79597055ee793f17f3670251c2099d6558e555ae7526",
-          "localSha256": "372957510105f8cd38d685eebd7c363a31832d1f89a979db468fa9e51335687a",
+          "localSha256": "15c2b3b9af04a54db5a0bf08ec8fcf7e6f6bf3450044e6fde27e700a93d901cd",
           "transformations": [
             "ImageGen reference",
             "PNG",
             "Potrace Bézier paths",
+            "SVG contour cleanup",
             "SVGO multipass"
           ]
         },
@@ -544,11 +539,12 @@
         "fileTitle": "Flag_of_Ostashkov_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Flag_of_Ostashkov_(Tver_oblast).png",
         "originalSha256": "bf9994d8e7def13d5b497da883e42f524424184f521d027f8c4237e14e16528c",
-        "localSha256": "5a12966dde2133979e2ddae07531e4e6a0c07f68186a96ced7a0012fbc3d4588",
+        "localSha256": "3c3afe8484a7de58cd7e90e0a9588d3bc02aa3f6d1635920e7854cd0064aa3c1",
         "transformations": [
           "ImageGen reference",
           "PNG",
           "Potrace Bézier paths",
+          "SVG contour cleanup",
           "SVGO multipass"
         ]
       },
@@ -560,8 +556,7 @@
         "http://www.heraldicum.ru/russia/texts/2018_ostashk.pdf"
       ],
       "files": {
-        "imagegen.png": "41ad043711054e1baad76c30143e5e3bce7cfa45a1a04d523da8f7f1bca10d4e",
-        "index.svg": "5a12966dde2133979e2ddae07531e4e6a0c07f68186a96ced7a0012fbc3d4588"
+        "index.svg": "3c3afe8484a7de58cd7e90e0a9588d3bc02aa3f6d1635920e7854cd0064aa3c1"
       }
     },
     "rzhev": {
@@ -579,11 +574,12 @@
         "fileTitle": "RUS_Ржев_flag.png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/RUS_Ржев_flag.png",
         "originalSha256": "7693eb5c703268c6306eada2bfeb6e335e416914692bb4a345317799a5647cfb",
-        "localSha256": "ab3672a459f39e0b28bcd2c06dfb4bdfe35df89e407d7c5bb320b9e6ee02cb0e",
+        "localSha256": "bea0587d5c8ef2717e2320cd22dda067aea90b441a1170e46e74d1efa7e74430",
         "transformations": [
           "ImageGen reference",
           "PNG",
           "Potrace Bézier paths",
+          "SVG contour cleanup",
           "SVGO multipass"
         ]
       },
@@ -595,8 +591,7 @@
         "https://www.heraldicum.ru/russia/texts/2022_rzhev.docx"
       ],
       "files": {
-        "imagegen.png": "44e5ac916b251fbb9cc2326b7a4151ae3c6d7b713eeb7411d40f6503a6dfafa4",
-        "index.svg": "ab3672a459f39e0b28bcd2c06dfb4bdfe35df89e407d7c5bb320b9e6ee02cb0e"
+        "index.svg": "bea0587d5c8ef2717e2320cd22dda067aea90b441a1170e46e74d1efa7e74430"
       }
     },
     "staritsa": {
@@ -614,11 +609,12 @@
         "fileTitle": "Flag_of_Staritcky_rayon_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Flag_of_Staritcky_rayon_(Tver_oblast).png",
         "originalSha256": "3e0fc3522eedc2c4dacec0374a5fb7325e92dab9f59a72fa1b059adfb3ea9bcc",
-        "localSha256": "b92b3fdde41201995eb13fa3df458516d6631ff3a714427ca442700e3c9f07c6",
+        "localSha256": "61b978c12f0555dc776425df40100901fb4b1b3f97abf85fe3fc48b0c19a240a",
         "transformations": [
           "ImageGen reference",
           "PNG",
           "Potrace Bézier paths",
+          "SVG contour cleanup",
           "SVGO multipass"
         ]
       },
@@ -628,8 +624,7 @@
         "https://www.vexillographia.ru/russia/subjects/tver.htm"
       ],
       "files": {
-        "imagegen.png": "5b6ce59cfdaa1737c8b91e1e1f016a74383baf5a58376002a0a5f9f7c47b5313",
-        "index.svg": "b92b3fdde41201995eb13fa3df458516d6631ff3a714427ca442700e3c9f07c6"
+        "index.svg": "61b978c12f0555dc776425df40100901fb4b1b3f97abf85fe3fc48b0c19a240a"
       }
     },
     "tver": {
@@ -647,7 +642,7 @@
         "fileTitle": "Flag_of_Tver.svg",
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Flag_of_Tver.svg",
         "originalSha256": "9b09667300fa9fc6b89bf43c3119348f63f0e894cc2438f59a5eebaee101a924",
-        "localSha256": "3aaf7ee2558659b9178eebff2ec4da5c905c4f8d8b950188c0555cea180de8ef",
+        "localSha256": "d04c6141823bb05702e372f14961591a1a954d8cb2b7a129cd3126ec283405ad",
         "transformations": [
           "Wikimedia SVG",
           "SVGO multipass"
@@ -660,7 +655,7 @@
         "https://www.vexillographia.ru/russia/subjects/towns/tvers.htm"
       ],
       "files": {
-        "index.svg": "3aaf7ee2558659b9178eebff2ec4da5c905c4f8d8b950188c0555cea180de8ef"
+        "index.svg": "d04c6141823bb05702e372f14961591a1a954d8cb2b7a129cd3126ec283405ad"
       }
     },
     "torzhok": {
@@ -678,11 +673,11 @@
         "fileTitle": "Flag_of_Torzhok_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Flag_of_Torzhok_(Tver_oblast).png",
         "originalSha256": "6f4e8a2ebcad689e8ac0cfd64c6bc2a1e74c0136d8915f28340e33d2c50ba7f6",
-        "localSha256": "059d740bb6c8efc89dcf5d71935b2c5efe01c173f7223c2b31acf038091244c3",
+        "localSha256": "3653c7abc3ac7b25fd26091958bde4d39248fc9716b133bfdfd3a6654992bbf9",
         "transformations": [
           "ImageGen reference",
           "PNG",
-          "Potrace Bézier paths",
+          "SVG geometry redrawn from reference",
           "SVGO multipass"
         ]
       },
@@ -695,8 +690,7 @@
         "http://www.heraldicum.ru/russia/texts/2020_torzhok.pdf"
       ],
       "files": {
-        "imagegen.png": "06b39ed595c9594977f3d6014d588f75ad00bb467b2ec328ccf64c1cff819a57",
-        "index.svg": "059d740bb6c8efc89dcf5d71935b2c5efe01c173f7223c2b31acf038091244c3"
+        "index.svg": "3653c7abc3ac7b25fd26091958bde4d39248fc9716b133bfdfd3a6654992bbf9"
       }
     },
     "toropets": {
@@ -714,11 +708,11 @@
         "fileTitle": "Flag_of_Toropetcky_rayon_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Flag_of_Toropetcky_rayon_(Tver_oblast).png",
         "originalSha256": "b5ae5b5c83877e6a3d5a471df39883a4f0fa1fe227ba62aef9df1e569aef6726",
-        "localSha256": "102e2a476caa0185630e8c09ecb4e00c7baae26b9d0f31d08b93d14cc8c06377",
+        "localSha256": "7f97d030bec2ab8d71a07920280fad6888a33ed44ca29729aa28b9b93c76a520",
         "transformations": [
           "ImageGen reference",
           "PNG",
-          "Potrace Bézier paths",
+          "SVG geometry redrawn from reference",
           "SVGO multipass"
         ]
       },
@@ -729,8 +723,7 @@
         "https://www.vexillographia.ru/russia/subjects/towns/toropec.htm"
       ],
       "files": {
-        "imagegen.png": "3b113bcafceb4d56c74528004444ea124ff3847a22c04a7ac8242af5375ffe68",
-        "index.svg": "102e2a476caa0185630e8c09ecb4e00c7baae26b9d0f31d08b93d14cc8c06377"
+        "index.svg": "7f97d030bec2ab8d71a07920280fad6888a33ed44ca29729aa28b9b93c76a520"
       }
     },
     "udomlya": {
@@ -748,11 +741,11 @@
         "fileTitle": "Flag_of_Udomelsky_rayon_(Tver_oblast).png",
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Flag_of_Udomelsky_rayon_(Tver_oblast).png",
         "originalSha256": "c421a229334a22ec5dddb44dbf0ca07761a0ff239f8fac1b4d04c5609a206ab6",
-        "localSha256": "21568a51c44ce356fd888e8505ced495aab55b5584d08658ca876abdf8a0634c",
+        "localSha256": "c16fb24bca884aa928f9b5a8e31f4dd68dfb0cf69e393ccf4bd9193a8e3696fb",
         "transformations": [
           "ImageGen reference",
           "PNG",
-          "Potrace Bézier paths",
+          "SVG geometry redrawn from reference",
           "SVGO multipass"
         ]
       },
@@ -762,8 +755,7 @@
         "https://www.vexillographia.ru/russia/subjects/tver.htm"
       ],
       "files": {
-        "imagegen.png": "688b61ab17b49ae3fbfabaf2815a6211cd851eee7203ccd5710ae8f3c0441134",
-        "index.svg": "21568a51c44ce356fd888e8505ced495aab55b5584d08658ca876abdf8a0634c"
+        "index.svg": "c16fb24bca884aa928f9b5a8e31f4dd68dfb0cf69e393ccf4bd9193a8e3696fb"
       }
     }
   },
