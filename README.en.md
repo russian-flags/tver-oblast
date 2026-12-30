@@ -23,25 +23,25 @@ Municipal flags are shown for Nelidovo. Earlier designs are preserved in `assets
 | City | Flag | SVG size | slug |
 | --- | --- | ---: | --- |
 | [Andreapol](<https://commons.wikimedia.org/wiki/File:Flag_of_Andreapolsky_rayon_(Tver_oblast).png>) | <img src="./assets/andreapol/index.svg" width="120" alt="Andreapol"> | 1.7 kB | `andreapol` |
-| [Bezhetsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Bezhetsk_(Tver_oblast).png>) | <img src="./assets/bezhetsk/index.svg" width="120" alt="Bezhetsk"> | 7.1 kB | `bezhetsk` |
+| [Bezhetsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Bezhetsk_(Tver_oblast).png>) | <img src="./assets/bezhetsk/index.svg" width="120" alt="Bezhetsk"> | 7.0 kB | `bezhetsk` |
 | [Bologoe](<https://commons.wikimedia.org/wiki/File:Flag_of_Bologoe_(Tver_oblast).png>) | <img src="./assets/bologoe/index.svg" width="120" alt="Bologoe"> | 0.9 kB | `bologoe` |
-| [Vesegonsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Vesegonsky_rayon_(Tver_oblast).png>) | <img src="./assets/vesegonsk/index.svg" width="120" alt="Vesegonsk"> | 27.9 kB | `vesegonsk` |
-| [Vyshniy Volochyok](<https://commons.wikimedia.org/wiki/File:Flag_of_Vyshny_Volochyok_(Tver_oblast).png>) | <img src="./assets/vyshniy-volochyok/index.svg" width="120" alt="Vyshniy Volochyok"> | 22.8 kB | `vyshniy-volochyok` |
-| [Zapadnaya Dvina](<https://commons.wikimedia.org/wiki/File:Flag_of_Zapadnodvinsky_rayon_(Tver_oblast).png>) | <img src="./assets/zapadnaya-dvina/index.svg" width="120" alt="Zapadnaya Dvina"> | 3.2 kB | `zapadnaya-dvina` |
+| [Vesegonsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Vesegonsky_rayon_(Tver_oblast).png>) | <img src="./assets/vesegonsk/index.svg" width="120" alt="Vesegonsk"> | 27.4 kB | `vesegonsk` |
+| [Vyshniy Volochyok](<https://commons.wikimedia.org/wiki/File:Flag_of_Vyshny_Volochyok_(Tver_oblast).png>) | <img src="./assets/vyshniy-volochyok/index.svg" width="120" alt="Vyshniy Volochyok"> | 22.5 kB | `vyshniy-volochyok` |
+| [Zapadnaya Dvina](<https://commons.wikimedia.org/wiki/File:Flag_of_Zapadnodvinsky_rayon_(Tver_oblast).png>) | <img src="./assets/zapadnaya-dvina/index.svg" width="120" alt="Zapadnaya Dvina"> | 3.0 kB | `zapadnaya-dvina` |
 | [Zubtsov](<https://commons.wikimedia.org/wiki/File:Flag_of_Zubtcov_(Tver_oblast).svg>) | <img src="./assets/zubtsov/index.svg" width="120" alt="Zubtsov"> | 0.6 kB | `zubtsov` |
-| [Kalyazin](<https://commons.wikimedia.org/wiki/File:Flag_of_Kalyazinsky_rayon_(Tver_oblast).png>) | <img src="./assets/kalyazin/index.svg" width="120" alt="Kalyazin"> | 2.3 kB | `kalyazin` |
-| [Kashin](<https://commons.wikimedia.org/wiki/File:Flag_of_Kashin_(Tver_oblast).png>) | <img src="./assets/kashin/index.svg" width="120" alt="Kashin"> | 3.3 kB | `kashin` |
-| [Kimry](<https://commons.wikimedia.org/wiki/File:Flag_of_Kimry_(Tver_Oblast).png>) | <img src="./assets/kimry/index.svg" width="120" alt="Kimry"> | 1.8 kB | `kimry` |
+| [Kalyazin](<https://commons.wikimedia.org/wiki/File:Flag_of_Kalyazinsky_rayon_(Tver_oblast).png>) | <img src="./assets/kalyazin/index.svg" width="120" alt="Kalyazin"> | 2.1 kB | `kalyazin` |
+| [Kashin](<https://commons.wikimedia.org/wiki/File:Flag_of_Kashin_(Tver_oblast).png>) | <img src="./assets/kashin/index.svg" width="120" alt="Kashin"> | 2.9 kB | `kashin` |
+| [Kimry](<https://commons.wikimedia.org/wiki/File:Flag_of_Kimry_(Tver_Oblast).png>) | <img src="./assets/kimry/index.svg" width="120" alt="Kimry"> | 1.7 kB | `kimry` |
 | [Konakovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Konakovo_(Tver_oblast)_(2010).svg>) | <img src="./assets/konakovo/index.svg" width="120" alt="Konakovo"> | 0.2 kB | `konakovo` |
-| [Krasny Kholm](<https://commons.wikimedia.org/wiki/File:Flag_of_Krasnokholmsky_rayon_(Tver_oblast).png>) | <img src="./assets/krasny-kholm/index.svg" width="120" alt="Krasny Kholm"> | 10.3 kB | `krasny-kholm` |
-| [Kuvshinovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Kuvshinovsky_rayon_(Tver_oblast).png>) | <img src="./assets/kuvshinovo/index.svg" width="120" alt="Kuvshinovo"> | 10.4 kB | `kuvshinovo` |
+| [Krasny Kholm](<https://commons.wikimedia.org/wiki/File:Flag_of_Krasnokholmsky_rayon_(Tver_oblast).png>) | <img src="./assets/krasny-kholm/index.svg" width="120" alt="Krasny Kholm"> | 10.2 kB | `krasny-kholm` |
+| [Kuvshinovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Kuvshinovsky_rayon_(Tver_oblast).png>) | <img src="./assets/kuvshinovo/index.svg" width="120" alt="Kuvshinovo"> | 10.2 kB | `kuvshinovo` |
 | [Likhoslavl](<https://commons.wikimedia.org/wiki/File:Flag_of_Likhoslavlsky_rayon_(Tver_oblast).svg>) | <img src="./assets/likhoslavl/index.svg" width="120" alt="Likhoslavl"> | 0.4 kB | `likhoslavl` |
-| [Nelidovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Nelidovsky_rayon_(Tver_oblast).png>) | <img src="./assets/nelidovo/index.svg" width="120" alt="Nelidovo"> | 12.7 kB | `nelidovo` |
-| [Ostashkov](<https://commons.wikimedia.org/wiki/File:Flag_of_Ostashkov_(Tver_oblast).png>) | <img src="./assets/ostashkov/index.svg" width="120" alt="Ostashkov"> | 19.9 kB | `ostashkov` |
-| [Rzhev](<https://commons.wikimedia.org/wiki/File:RUS_Ржев_flag.png>) | <img src="./assets/rzhev/index.svg" width="120" alt="Rzhev"> | 40.5 kB | `rzhev` |
-| [Staritsa](<https://commons.wikimedia.org/wiki/File:Flag_of_Staritcky_rayon_(Tver_oblast).png>) | <img src="./assets/staritsa/index.svg" width="120" alt="Staritsa"> | 24.1 kB | `staritsa` |
-| [Tver](<https://commons.wikimedia.org/wiki/File:Flag_of_Tver.svg>) | <img src="./assets/tver/index.svg" width="120" alt="Tver"> | 21.9 kB | `tver` |
-| [Torzhok](<https://commons.wikimedia.org/wiki/File:Flag_of_Torzhok_(Tver_oblast).png>) | <img src="./assets/torzhok/index.svg" width="120" alt="Torzhok"> | 1.5 kB | `torzhok` |
+| [Nelidovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Nelidovsky_rayon_(Tver_oblast).png>) | <img src="./assets/nelidovo/index.svg" width="120" alt="Nelidovo"> | 12.5 kB | `nelidovo` |
+| [Ostashkov](<https://commons.wikimedia.org/wiki/File:Flag_of_Ostashkov_(Tver_oblast).png>) | <img src="./assets/ostashkov/index.svg" width="120" alt="Ostashkov"> | 19.6 kB | `ostashkov` |
+| [Rzhev](<https://commons.wikimedia.org/wiki/File:RUS_Ржев_flag.png>) | <img src="./assets/rzhev/index.svg" width="120" alt="Rzhev"> | 40.4 kB | `rzhev` |
+| [Staritsa](<https://commons.wikimedia.org/wiki/File:Flag_of_Staritcky_rayon_(Tver_oblast).png>) | <img src="./assets/staritsa/index.svg" width="120" alt="Staritsa"> | 23.6 kB | `staritsa` |
+| [Tver](<https://commons.wikimedia.org/wiki/File:Flag_of_Tver.svg>) | <img src="./assets/tver/index.svg" width="120" alt="Tver"> | 18.1 kB | `tver` |
+| [Torzhok](<https://commons.wikimedia.org/wiki/File:Flag_of_Torzhok_(Tver_oblast).png>) | <img src="./assets/torzhok/index.svg" width="120" alt="Torzhok"> | 1.4 kB | `torzhok` |
 | [Toropets](<https://commons.wikimedia.org/wiki/File:Flag_of_Toropetcky_rayon_(Tver_oblast).png>) | <img src="./assets/toropets/index.svg" width="120" alt="Toropets"> | 2.9 kB | `toropets` |
 | [Udomlya](<https://commons.wikimedia.org/wiki/File:Flag_of_Udomelsky_rayon_(Tver_oblast).png>) | <img src="./assets/udomlya/index.svg" width="120" alt="Udomlya"> | 3.3 kB | `udomlya` |
 
